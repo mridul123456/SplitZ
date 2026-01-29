@@ -1,0 +1,8 @@
+To install shadcn : npx shadcn@latest init
+
+Shadcn 
+Button : npx shadcn@latest add button
+npx shadcn@latest add avatar badge calendar card command dialog input label popover radio-group select slider sonner textarea tabs
+
+Convex
+npm i convex
