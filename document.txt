@@ -6,3 +6,19 @@ npx shadcn@latest add avatar badge calendar card command dialog input label popo
 
 Convex
 npm i convex
+
+For user management System : Clerk
+URL :  https://go.clerk.com/io4ILbV
+npm install @clerk/nextjs
+
+
+Inngest
+npm i inngest
+npx inngest-cli@latest dev
+
+Convex 
+to run the seed file to store dummy data in the convex db
+
+
+Install react-hook-form library and zod for validation
+npm i react-hook-form zod @hookform/resolvers
